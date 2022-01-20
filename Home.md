@@ -6,6 +6,6 @@
   <text>
     <h5>
     Explore the dashboard to learn more about meteorites, how we classify and detect them and where they fell.
-    https://rawcdn.githack.com/ChristianPala/meteorite_landings/4446200fd6e92f8e16dffc70c8f6cbdec936a9ea/home.html
+    [Dashboard](https://rawcdn.githack.com/ChristianPala/meteorite_landings/4446200fd6e92f8e16dffc70c8f6cbdec936a9ea/home.html)
     </h5>
   </text>
